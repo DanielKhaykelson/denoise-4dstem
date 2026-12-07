@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the preprint below."
+title: "denoise-4dstem: self-supervised denoising of low-dose 4D-STEM on charge-sharing detectors"
+authors:
+  - family-names: Khaykelson
+    given-names: Daniel
+version: 0.1.0
+date-released: 2026-11-23
+license: MIT
+repository-code: "https://github.com/DanielKhaykelson/denoise-4dstem"
+keywords:
+  - "4D-STEM"
+  - "electron microscopy"
+  - "electron diffraction"
+  - "denoising"
+  - "self-supervised learning"
+  - "Noise2Noise"
+  - "blind-spot network"
+  - "low dose"
+  - "beam-sensitive materials"
+  - "cellulose"
+  - "hybrid-pixel detector"
+  - "charge sharing"
+preferred-citation:
+  type: article
+  title: "Mapping Cellulose in the Plant Cell Wall by Self-Supervised Denoising of Low-Dose 4D-STEM Data"
+  authors:
+    - family-names: Khaykelson
+      given-names: Daniel
+    - family-names: Nero
+      given-names: Mathias
+    - family-names: Willhammar
+      given-names: Tom
+  journal: "arXiv preprint"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.07499"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.07499"

@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "denoise-4dstem"
+version = "0.1.0"
+description = "Self-supervised denoising of low-dose 4D-STEM: Noise2Noise on count splits and a structured blind-spot network for charge-sharing detectors"
+keywords = ["4D-STEM", "electron microscopy", "electron diffraction", "denoising", "self-supervised learning", "Noise2Noise", "blind-spot network", "low dose", "beam-sensitive materials", "cellulose", "hybrid-pixel detector", "charge sharing"]
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Daniel Khaykelson and contributors"}]
+requires-python = ">=3.9"
+dependencies = ["numpy", "scipy", "torch", "h5py", "matplotlib"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+formats = ["tifffile", "ncempy"]      # .tif stacks and Gatan .dm3 / .dm4
+
+[project.scripts]
+denoise4dstem-gui = "denoise4dstem.gui:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.black]
+line-length = 110
+target-version = ["py39"]

@@ -1,0 +1,8 @@
+{
+  "beamdamage_raw": "data/raw/beamDamage.hdf5",
+  "cell2_raw_dir": "data/raw/cell2",
+  "dose_preprocessed_dir": "data/preprocessed/dose",
+  "cell2_preprocessed_dir": "data/preprocessed/cell2",
+  "align3d": "data/preprocessed/cell2/align3d.npz",
+  "output_dir": "outputs"
+}

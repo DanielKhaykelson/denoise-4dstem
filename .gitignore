@@ -1,0 +1,33 @@
+outputs/
+figures/
+config/paths.json
+*.h5
+*.hdf5
+*.npz
+*.npy
+*.pt
+__pycache__/
+*.egg-info/
+.pytest_cache/
+
+# LaTeX build files
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg
+paper/*.toc
+paper/*.synctex.gz
+
+# kept local for now
+paper/
+TODO.md
+scripts/run_*.sh
+scripts/_unused/
+RESULTS.md
+notebooks/*.png
+notebooks/*_out/
+!data/
+data/*
+!data/toy_cellulose_sim.h5
+!sim/background_scan01.npz

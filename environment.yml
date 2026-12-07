@@ -1,0 +1,41 @@
+# One environment that runs everything in this repository: the package, the viewer, the notebooks, the scripts behind
+# the paper (including the py4DSTEM peak finding) and the multislice simulations (abTEM).
+#
+#   conda env create -f environment.yml
+#   conda activate denoise4dstem
+#
+# The versions are the ones the paper was run with. torch is taken with CUDA 11.8 where such a build exists
+# (Windows, Linux); without an NVIDIA GPU the same environment runs on the CPU.
+name: denoise4dstem
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu118
+      - torch==2.6.0
+      - numpy==1.26.4
+      - scipy
+      - h5py
+      - matplotlib
+      - scikit-learn<1.5
+      - scikit-image
+      - py4DSTEM==0.14.18
+      - abtem==1.0.9
+      # GPU multislice (abTEM on CuPy, CUDA 11.8); not available on macOS, where the simulations run with --device cpu
+      - cupy-cuda11x==13.6.0; platform_system != "Darwin"
+      - nvidia-cuda-runtime-cu11; platform_system != "Darwin"
+      - nvidia-cuda-nvrtc-cu11; platform_system != "Darwin"
+      - nvidia-cublas-cu11; platform_system != "Darwin"
+      - nvidia-cufft-cu11; platform_system != "Darwin"
+      - nvidia-curand-cu11; platform_system != "Darwin"
+      - nvidia-cusolver-cu11; platform_system != "Darwin"
+      - nvidia-cusparse-cu11; platform_system != "Darwin"
+      - ase
+      - tifffile
+      - ncempy<=1.11.2
+      - jupyterlab
+      - ipykernel
+      - pytest
+      - -e .
