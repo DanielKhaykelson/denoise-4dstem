@@ -13,7 +13,7 @@ positions. Two networks cover the two kinds of detector, and one measurement on 
 
 `method="auto"` measures the correlation between the two halves of a binomial split and picks for you.
 
-![Viewer: one frame before and after](docs/gui_example.png)
+![Viewer: one frame before and after](https://raw.githubusercontent.com/DanielKhaykelson/denoise-4dstem/main/docs/gui_example.png)
 
 ## Install
 
@@ -29,9 +29,15 @@ included), the scripts behind the paper with their py4DSTEM peak finding, the mu
 tests. It uses Python 3.11 and the versions the paper was run with (PyTorch 2.6, py4DSTEM 0.14.18, abTEM 1.0.9). A
 CUDA GPU is used if there is one; without it the same environment runs on the CPU.
 
-To use only the denoiser in an environment of your own, `pip install -e .` is enough (Python 3.9 or newer; numpy,
-scipy, torch, h5py, matplotlib), and `pip install -e .[formats]` adds the readers for `.tif` stacks and Gatan
-`.dm3` / `.dm4`.
+To use only the denoiser in an environment of your own, install the package from PyPI:
+
+```bash
+pip install denoise-4dstem
+```
+
+This needs Python 3.9 or newer and brings numpy, scipy, torch, h5py and matplotlib. `pip install denoise-4dstem[formats]`
+adds the readers for `.tif` stacks and Gatan `.dm3` / `.dm4`. The toy dataset, the notebooks and the paper scripts are
+not part of the PyPI package; they come with the repository.
 
 ## Three ways to use it
 
